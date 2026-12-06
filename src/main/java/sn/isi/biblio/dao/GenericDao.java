@@ -1,4 +1,10 @@
 package sn.isi.biblio.dao;
 
-public class GenericDao {
+import java.util.Optional;
+
+public interface GenericDao<T,ID> {
+   T save (T entity);
+   Optional<T> findById(ID id);
+   boolean update(T entity);
+   boolean deleteById(ID id);
 }
