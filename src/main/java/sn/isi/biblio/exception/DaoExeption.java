@@ -1,4 +1,0 @@
-package sn.isi.biblio.exception;
-
-public class DaoExeption {
-}

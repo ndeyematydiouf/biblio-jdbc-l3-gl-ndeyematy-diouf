@@ -1,4 +1,12 @@
 package sn.isi.biblio.dao;
 
-public class CategoryDao {
+import sn.isi.biblio.model.Category;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface  CategoryDao extends GenericDao<Category, Integer > {
+    Optional<Category> findByLabel(String label);
+    int countBooksByCategoryId(int categoryId);
+    List<String> findAllWithBookCount();
 }
